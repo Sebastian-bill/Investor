@@ -1,0 +1,18 @@
+
+{
+    "id": "c1a2b3c4-d5e6-7890-abcd-ef1234567890",
+    "name": "Investor Module",
+    "publisher": "Sound Fund Services",
+    "version": "1.0.0.0",
+    "brief": "Investor management module based on dimensions",
+    "description": "Lightweight investor module for Business Central with dimensions and KPIs",
+    "platform": "27.0.0.0",
+    "application": "27.0.0.0",
+    "idRanges": [
+        {
+            "from": 52000,
+            "to": 52049
+        }
+    ],
+    "runtime": "11.0"
+}
